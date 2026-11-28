@@ -16,5 +16,10 @@ Official Test RMSE: 19.160268937614596
 Official Test R2: 0.7874096035957336
 ```
 4. model and MinMaxScaler object saved and downloaded.
-5. Ready for further development. Next Step: API and FrontEnd Develoopment and Deployment
+5. Ready for further development. Next Step: API and FrontEnd Develoopment and Deployment.  
+  
+## Stage 2 : UI and Deployment 
+1. Update: Environment setup and installing dependencies.  
+2. Update: Started writing streamlit UI and loaded the model in the cache.  
+
 
