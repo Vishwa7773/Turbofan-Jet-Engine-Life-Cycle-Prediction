@@ -21,5 +21,6 @@ Official Test R2: 0.7874096035957336
 ## Stage 2 : UI and Deployment 
 1. Update: Environment setup and installing dependencies.  
 2. Update: Started writing streamlit UI and loaded the model in the cache.  
+3. Update: Added feature-data upload,data validation,model prediction. Next step: Engine Health status and visualizations
 
 
