@@ -66,5 +66,19 @@ if file is not None:
             predicted_rul=prediction[0][0]
 
             st.metric("Predicted Remaining Useful Life is ",f"{predicted_rul:.2f} cycles")
-            
+
+        st.subheader("Engine Health Status")
+        if predicted_rul>60:
+            st.success("Engine in good condition!!")
+        elif predicted_rul>=30:
+            st.warning("Engine requires monitoring!!")
+        else:
+            st.error("Engine status critical, immediate action required!!")
+
+        progress=float(max(0,min(predicted_rul/125,1)))
+        st.subheader("Engine life pregress bar")
+        st.progress(progress)
+        st.caption(f"Estimated RUL: {predicted_rul:.2f} out of 125 cycles")
+
+
 
