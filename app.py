@@ -3,6 +3,7 @@ import tensorflow as tf
 import pickle
 import numpy as np
 import pandas as pd
+import plotly.express as px
 
 
 @st.cache_resource
@@ -80,5 +81,17 @@ if file is not None:
         st.progress(progress)
         st.caption(f"Estimated RUL: {predicted_rul:.2f} out of 125 cycles")
 
+        st.subheader("Sensor Data Analysis")
+        sensor_cols=expected_cols[4:]
+        selected_cols=st.selectbox("Select Sensors",options=sensor_cols)
 
+        with st.spinner("Plotting.....",show_time=True):
+            try:
+                fig=px.line(data_frame=engine_data,x="cycle",y=selected_cols,title=f"{selected_cols} Measurements Across Operating Cycles",
+                    labels={"cycle": "Operating Cycle",selected_cols: "Sensor Measurement"})
 
+                fig.update_layout(template="plotly_white",hovermode="x unified")
+                st.plotly_chart(fig,use_container_width=True)
+            except Exception as e:
+                st.error(f"Not able to load plot due to {e}")
+            

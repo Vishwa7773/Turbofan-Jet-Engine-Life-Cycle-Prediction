@@ -23,5 +23,7 @@ Official Test R2: 0.7874096035957336
 2. Update: Started writing streamlit UI and loaded the model in the cache.  
 3. Update: Added feature-data upload,data validation,model prediction. Next step: Engine Health status and visualizations.  
 4. Update: Added Engine health status with progress bar. Next step: Create plots for engine health status based on sensor values.  
+5. Update Added Sensor measurement plot for life cycles using plotly. Next step: Create Visualization for the RUL trend.  
+  
 
 
