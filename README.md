@@ -189,6 +189,14 @@ Some improvements I would like to explore:
 - Model performance comparison and further hyperparameter tuning.
 - Deployment of the application for public access.
 
+## Screenshots
+### Home Page
+![Home Page](images/Screenshot%202026-12-03%20213159.png)  
+### Screenshot 1 
+![Screenshot 1](images/Screenshot%202026-12-03%20213240.png)
+### Screenshot 2 
+![Screenshot 2](images/Screenshot%202026-12-03%20213257.png) 
+
 ## Acknowledgements
 
 Thanks to NASA for providing the C-MAPSS turbofan engine simulation dataset, which makes research and experimentation in predictive maintenance possible.
